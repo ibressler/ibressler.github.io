@@ -3,7 +3,7 @@ title: Process software
 subtitle: Control, analysis and middleware software
 date: 2026-09-05
 weight: 3
-image: "logo-large.png"
+image: "services-software.png"
 draft: false
 ---
 

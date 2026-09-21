@@ -22,13 +22,17 @@ footer {
 .gallery {
   .overlay {
     visibility: visible;
-    opacity: 0.9;
+    opacity: 0.8;
     h2, h3 {
         text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
         text-align: center;}
     h3 {
         font-size: 100%;
     }
+  }
+  .gallery-img-container img {
+    // The illustration fills the entire page, and the overlay screen keeps the text legible.
+    padding: 10%;
   }
 }
 

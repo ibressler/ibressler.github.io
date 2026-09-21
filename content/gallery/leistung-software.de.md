@@ -3,7 +3,7 @@ title: Prozesssoftware
 subtitle: Steuer-, Auswerte- und Middleware-Software
 date: 2026-09-05
 weight: 3
-image: "logo-large.png"
+image: "services-software.png"
 draft: false
 ---
 

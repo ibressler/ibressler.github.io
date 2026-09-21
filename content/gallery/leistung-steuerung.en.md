@@ -3,7 +3,7 @@ title: Machine control
 subtitle: Commissioning custom and prototype machines
 date: 2026-09-05
 weight: 1
-image: "logo-large.png"
+image: "services-control.png"
 draft: false
 ---
 

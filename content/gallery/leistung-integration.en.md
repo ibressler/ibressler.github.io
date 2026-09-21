@@ -3,7 +3,7 @@ title: Instrument integration
 subtitle: Automated acquisition of measurement data
 date: 2026-09-05
 weight: 2
-image: "logo-large.png"
+image: "services-integration.png"
 draft: false
 ---
 
