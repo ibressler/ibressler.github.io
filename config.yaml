@@ -18,7 +18,6 @@ ignoreErrors: ["error-remote-getresource"]
 
 module:
   imports:
-    - path: github.com/hugo-mods/icons
     - path: github.com/hugo-mods/lazyimg
 
 markup:
