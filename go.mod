@@ -1,7 +1,0 @@
-module github.com/ibressler/ibressler.github.io
-
-go 1.17
-
-require (
-	github.com/hugo-mods/lazyimg v0.0.0-20211204103006-f8df703cfde3 // indirect
-)

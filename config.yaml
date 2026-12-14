@@ -16,10 +16,6 @@ caches:
 
 ignoreErrors: ["error-remote-getresource"]
 
-module:
-  imports:
-    - path: github.com/hugo-mods/lazyimg
-
 markup:
   goldmark:
     renderer:
@@ -71,9 +67,6 @@ Params:
 
 ## Theme features:
   Feat:
-    # useLazySizes to lazy load images with lazysizes (recommended)
-    useLazySizes: true
-
     # ajaxBasin uses Basin for a functional contact form.
     ajaxBasin: "https://usebasin.com/f/a995a49d2fc1"
 
